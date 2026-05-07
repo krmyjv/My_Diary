@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome | My Diary </title>
+
+    <!-- IT Style Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins', sans-serif;
+        }
+
+        body{
+            background:#0a192f;
+            color:white;
+            min-height:100vh;
+            display:flex;
+            flex-direction:column;
+        }
+
+        header{
+            background:#081221;
+            padding:20px 60px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            border-bottom:4px solid #ffd60a;
+        }
+
+        header h1{
+            font-size:30px;
+            font-weight:700;
+        }
+
+        header h1 a{
+            text-decoration:none;
+            color:#ffd60a;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+            font-size:18px;
+            font-weight:600;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#64b5ff;
+            text-decoration:underline;
+        }
+
+        /* Welcome Section */
+
+        section{
+            flex:1;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            padding:30px;
+        }
+
+        .welcome-container{
+            max-width:850px;
+        }
+
+        h2{
+            font-size:85px;
+            text-transform:uppercase;
+            letter-spacing:5px;
+            margin-bottom:15px;
+            color:#ffd60a;
+            border-bottom:8px solid #64b5ff;
+            display:inline-block;
+            padding-bottom:10px;
+        }
+
+        h3{
+            font-size:30px;
+            color:#64b5ff;
+            margin-bottom:30px;
+            font-weight:500;
+        }
+
+        p{
+            font-size:22px;
+            line-height:1.8;
+            margin-bottom:45px;
+            color:#dbeafe;
+        }
+
+        /* Button */
+
+        .btn{
+            display:inline-block;
+            background:#ffd60a;
+            color:#081221;
+            padding:16px 40px;
+            text-decoration:none;
+            font-size:22px;
+            font-weight:700;
+            border-radius:12px;
+            transition:0.3s;
+            box-shadow:8px 8px 0px rgba(0,0,0,0.5);
+        }
+
+        .btn:hover{
+            transform:translateY(-5px);
+            background:#64b5ff;
+            color:white;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#081221;
+            border-top:4px solid #ffd60a;
+            font-weight:600;
+            color:white;
+        }
+
+        /* Responsive */
+
+        @media(max-width:900px){
+
+            header{
+                flex-direction:column;
+                gap:15px;
+            }
+
+            nav a{
+                margin:0 10px;
+                font-size:16px;
+            }
+
+            h2{
+                font-size:55px;
+            }
+
+            h3{
+                font-size:24px;
+            }
+
+            p{
+                font-size:18px;
+            }
+
+            .btn{
+                font-size:18px;
+                padding:14px 30px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <h1>
+        <a href="webpage.html">My About</a>
+    </h1>
+
+    <nav>
+        <a href="webpage.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="diary.html">Diary</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+<section>
+
+    <div class="welcome-container">
+
+        <h2>Welcome</h2>
+
+        
+        <p>
+            Hello! I'm Villacorta, Jay Mark M., a 20-year-old 2nd Year BSIT Student at Colegio de Sta. Teresa de Avila.
+I am passionate about technology and web development. My dream is to become a successful Web Developer and create websites and systems that can help people and businesses.
+Aside from coding and studying, I also enjoy solving Rubik’s Cube, playing the guitar, playing basketball, and spending time playing online games.
+        </p>
+
+        <a href="diary.html" class="btn">
+            View My Diary
+        </a>
+
+    </div>
+
+</section>
+
+
+
+</body>
+</html>
